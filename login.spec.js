@@ -13,8 +13,8 @@ test('login test', async ({ page }) => {
 
   // Click login button
   await page.click('#loginBtn');
+asdfghjklzxcvbnm,asdfghjkzxcvbn
+  
 
-  // Verify login success (example: dashboard visible)
-asdfghjkl
 
 });
